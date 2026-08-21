@@ -1,0 +1,29 @@
+{
+  "ok": true,
+  "project": "project-13073828",
+  "generated_at": "2026-08-20 12:57:11",
+  "chrome": "E:\\playwright-browsers\\chromium-1187\\chrome-win\\chrome.exe",
+  "routes": [
+    "/",
+    "/about",
+    "/detail/daihao-zhuque",
+    "/detail/fangxuehou-mofake",
+    "/detail/jiguang-xingjing",
+    "/detail/jixie-zhi-xin",
+    "/detail/mao-yu-shijian-lvren",
+    "/detail/nihong-huiyin",
+    "/detail/qingchun-chongcixian",
+    "/detail/shenyuan-shipu",
+    "/detail/wudu-zhentanshe",
+    "/detail/xiaodao-richang",
+    "/detail/xingqiong-zhiren",
+    "/detail/yehang-xingtu",
+    "/detail/yinghua-fangchengshi",
+    "/detail/yuexia-jian-ge",
+    "/detail/yuling-shaoniantuan",
+    "/detail/yunduan-liaoliwu",
+    "/list"
+  ],
+  "route_count": 19,
+  "missing_assets": []
+}
